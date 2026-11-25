@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>Seneso.RateLimiter</PackageId>
+    <Authors>Eslam Ashraf</Authors>
+    <Description>Thread-safe, dependency-free rate limiters for .NET: token bucket and sliding window log, with an injectable clock.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/SENESO/rate-limiter-csharp</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>
